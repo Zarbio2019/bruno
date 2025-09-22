@@ -2,7 +2,7 @@ require('dotenv').config({ path: process.env.DOTENV_PATH });
 
 const config = {
   appId: 'com.usebruno.app',
-  productName: 'Bruno',
+  productName: 'SuperAPITester',
   electronVersion: '37.2.6',
   directories: {
     buildResources: 'resources',
